@@ -1,0 +1,78 @@
+# 🖥️ Simulateur d'Ordonnancement de Processus
+
+## 📋 Présentation
+
+Application web interactive développée dans le cadre des Travaux Pratiques de la filière **Bachelor Sécurité Informatique et Réseaux (BSIR)** à l'**EST Guelmim**.
+
+**Auteur :** EL AABBADI CHAYMAE  
+**Encadrant :** Pr. ASSIMI Younes  
+**Année universitaire :** 2025-2026  
+**Module :** Administration Systèmes et Réseaux
+
+## 🎯 Objectifs
+
+Cette application permet de :
+- **Visualiser** l'exécution des processus CPU dans le temps
+- **Comparer** les algorithmes d'ordonnancement classiques
+- **Analyser** les métriques de performance système
+- **Comprendre** l'impact de différents paramètres d'ordonnancement
+
+## ✨ Fonctionnalités Principales
+
+### 🔧 Configuration Flexible
+- Choix parmi 4 algorithmes d'ordonnancement
+- Configuration coopérative ou préemptive
+- Support multi-cœurs (1 à 4 cœurs CPU)
+- Quantum ajustable pour Round Robin
+- Temps de simulation personnalisable
+
+### 📊 Gestion des Processus
+- Interface intuitive pour ajouter/supprimer des processus
+- Configuration individuelle pour chaque processus :
+  - Temps d'arrivée
+  - Durée Burst 1
+  - Durée des opérations E/S
+  - Durée Burst 2
+  - Priorité statique
+- Couleurs distinctes pour chaque processus
+
+### 📈 Visualisation Avancée
+- **Diagramme de Gantt précis** avec échelle temporelle exacte
+- Pistes séparées pour chaque cœur CPU
+- Piste dédiée aux opérations E/S
+- Légende interactive et tooltips informatifs
+- Temps de début/fin affichés sur chaque bloc
+
+### 📊 Analyse des Performances
+- Calcul automatique des métriques :
+  - Temps de rotation (TR) par processus
+  - Temps d'attente (TA) par processus
+  - Moyennes globales
+  - Utilisation CPU (%)
+  - Débit du système
+- Statistiques présentées sous forme de cartes claires
+
+## 🚀 Algorithmes Implémentés
+
+| Algorithme | Type | Description |
+|------------|------|-------------|
+| **FIFO** | Non-préemptif | Premier Arrivé, Premier Servi |
+| **SJF** | Non-préemptif | Plus Court Travail d'Abord |
+| **Priorité** | Non-préemptif | Ordonnancement par priorité statique |
+| **Round Robin** | Préemptif | Tourniquet avec quantum configurable |
+
+## 🛠️ Technologies Utilisées
+
+### Frontend
+- **HTML5** : Structure sémantique
+- **CSS3** : Design moderne avec variables CSS
+- **JavaScript (ES6+)** : Logique de simulation
+- **Font Awesome 6** : Icônes vectorielles
+
+### Design
+- **Design System** : Palette de couleurs cohérente
+- **Responsive Design** : Adapté mobile et desktop
+- **CSS Grid & Flexbox** : Mise en page moderne
+- **Animations CSS** : Expérience utilisateur fluide
+
+
